@@ -1,3 +1,5 @@
-# Exposição Impacto Social (14 faculdades)
+# Social Impact Exhibit
 
-O intuito desta aplicação é uma mostra das 14 faculdades da U.Porto, a realizar-se na Reitoria, fazendo realçar o objecto social de cada uma das faculdades via as respectivas acções de impacto social que estas tiveram. Pretende-se criar uma "meta-aplicação" que corra num tablet (ambiente Android) que possa depois ser instanciada para cada uma das faculdades.
+This application aims to present each one of the 14 faculties of the University of Porto, to be displayed in an exhibit in the university's rectory.
+Each faculty is represented by an android tablet, whose content should highlight the social impact of the institution.
+This is to be accomplished by means of a "meta-application" running on an Android tablet, with specific instances for each faculty.
