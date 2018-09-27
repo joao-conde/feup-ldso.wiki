@@ -6,7 +6,9 @@ A visitor to U.Porto's rectory can get to know each faculty and its social impac
 
 
 
-#TODO: complete with specific information 
+#TODO: complete with specific information
+
+### Scrum Effort Scale: Exponential (1, 2, 4, 8)
 
 
 
