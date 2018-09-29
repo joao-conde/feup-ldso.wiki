@@ -2,7 +2,7 @@
 
 For a U.Porto's rectory visitor who does not know the University, its faculties and social importance, the application to be displayed at Social Impact exhibition is a Web-based service that provides information about the social impact of each one of the 14 faculties as well as its relevance in the community's future. 
 
-Unlike general exhibition apps, our product provides interactive and impactful way to show the influence of the U. Porto's developed projects in the society.
+Unlike any other app on the market, our product provides an interactive and an impactful way to show the influence of the U. Porto's developed projects in the society.
 
 ------
 
