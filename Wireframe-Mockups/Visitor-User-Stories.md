@@ -1,4 +1,3 @@
-### Visitor Wireframe Mockups 
 ##### Featured on all Mockups
 * [Language Selection - User](#1) - via top right corner button
 
