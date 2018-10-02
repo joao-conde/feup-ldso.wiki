@@ -7,9 +7,15 @@
 
 ![select-faculty](uploads/a73018f586ef0f0221a8197194090ea9/select-faculty.png)
 
-##### Faculty Main View
+##### Faculty Main View - Unlocked
 * [View Faculty Logo](#24)
 * [View Faculty Introduction](#23)
+* [Lock "Presenter View"](#10) - Via top right 'Lock' icon
+
+![main-faculty-view](uploads/a4230142ebea58d203c088f13f711b92/main-faculty-view.png)
+
+##### Faculty Main View - Locked
+* [Unlock From "Presenter View"](#36) - Via top right 'Unlock' icon
 
 ![faculty-main-screen](uploads/a1ded29ed415c61ab234049971919a42/faculty-main-screen.png)
 
