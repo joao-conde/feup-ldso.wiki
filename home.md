@@ -12,7 +12,6 @@ Although there are somewhat similar apps (_e.g._ [Study UK Exhibitions](https://
 
 
 ### Roles
-![RolesDiagram-2](uploads/29959f21bcb0f3b1ac16462fcdbc75c9/RolesDiagram-2.jpg)
-
+![RolesDiagram](uploads/7de6b9aa5218884495d0b055ffdee6c4/RolesDiagram.jpg)
 
 
