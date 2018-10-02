@@ -10,6 +10,10 @@ Athough there are similar apps like this [one](https://play.google.com/store/app
 * Effort points have an approximately 1 to 2 relation with ideal real work hours (1 effort point equals 2 work hours);
 
 
+### Roles
+![RolesDiagram](uploads/d5a8e34d7bad14767ebe9c452a47fad0/RolesDiagram.png)
+
+
 
 
 
