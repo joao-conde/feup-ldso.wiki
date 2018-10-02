@@ -11,17 +11,19 @@
 ![faculty-admin-main](uploads/a40599a1a09903b8cc7871feaf4408e1/faculty-admin-main.png)
 
 ##### Promotional Videos Admin View
-* [Edit Promotional Video](#11)
+* [Add Promotional Vide](#37)
+* [Delete Promotional Video](#38)
 
-![promotional-videos-admin](uploads/0a818fb6bd50e19941b1f91543c18b77/promotional-videos-admin.png)
+![edit-promotional-video](uploads/f1a0e78ccfac6c1aeeca393905eb1c7c/edit-promotional-video.png)
 
 ##### Faculty Projects Admin View
 * [Add Faculty Project](#21)
 
 ![add-faculty-project](uploads/caaa47c1f947d7068e088d807a2279a7/add-faculty-project.png)
 
-##### Faculty Projects Admin View #2
+##### Faculty Projects Admin View 2
 * [Edit Faculty Projects](#12)
+* [Delete Faculty Project](#14) - Via button on top right
 
 ![edit-faculty-project](uploads/912e440ebf12348ac5b3479ff48cd6c5/edit-faculty-project.png)
 
