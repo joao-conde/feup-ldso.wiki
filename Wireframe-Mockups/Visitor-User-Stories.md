@@ -1,35 +1,35 @@
 ##### Featured on all Mockups
-* [Language Selection - User](#1) - via top right corner button
+* [Language Selection](#1) - via top right corner button
 
 ##### Main Screen
 
-* [Menu for Selecting a Faculty - User](#4)
+* [Menu for Selecting a Faculty](#4)
 
 ![select-faculty](uploads/a73018f586ef0f0221a8197194090ea9/select-faculty.png)
 
 ##### Faculty Main View
-* [View Faculty Logo - User](#7)
-* [View Faculty Introduction - User](#8)
+* [View Faculty Logo](#7)
+* [View Faculty Introduction](#8)
 
 ![faculty-main-screen](uploads/a1ded29ed415c61ab234049971919a42/faculty-main-screen.png)
 
 ##### Faculty Main View #2, *After Scroll*
-* [View Faculty Location - User](#9)
+* [View Faculty Location](#9)
 
 ![faculty-location](uploads/fd141afd644d52b0e250c46206164c86/faculty-location.png)
 
 ##### Promotional Videos View
-* [View Promotional Video - User](#3)
+* [View Promotional Video](#3)
 
 ![promotional-videos](uploads/4a90992a447792dddc02f9fec0087321/promotional-videos.png)
 
 ##### Social Impact Projects View
-* [View Social Impact Projects - User](#6)
-* [Search Bar - User](#5) - Via box on top left corner
+* [View Social Impact Projects](#6)
+* [Search Bar](#5) - Via box on top left corner
 
 ![social-impact-projects](uploads/506288378f0bd3e8769c4d0fcdead35b/social-impact-projects.png)
 
 ##### Future Prospects View
-* [View Faculty's Future Prospects - User](#2)
+* [View Faculty's Future Prospects](#2)
 
 ![future-prospects](uploads/be9eaf64b1aa9115e8201258fd07bfb1/future-prospects.png)
