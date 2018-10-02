@@ -12,7 +12,7 @@ Although there are somewhat similar apps (_e.g._ [Study UK Exhibitions](https://
 
 
 ### Roles
-![RolesDiagram](uploads/3a2dea335bdf1e45dd60bfca9101ed44/RolesDiagram.jpg)
+![RolesDiagram-2](uploads/29959f21bcb0f3b1ac16462fcdbc75c9/RolesDiagram-2.jpg)
 
 
 
