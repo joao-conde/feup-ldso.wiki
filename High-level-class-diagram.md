@@ -1,1 +1,1 @@
-![high-level-concept-diagram](uploads/ce0ea4b05096ca385bd3069192d36fcf/high-level-concept-diagram.jpg)
+![high-level-concept-diagram](uploads/b410e4743e1fadd7cac76d4394c3809c/high-level-concept-diagram.jpg)
