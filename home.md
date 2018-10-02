@@ -11,8 +11,7 @@ Athough there are similar apps like this [one](https://play.google.com/store/app
 
 
 ### Roles
-![RolesDiagram](uploads/d5a8e34d7bad14767ebe9c452a47fad0/RolesDiagram.png)
-
+![RolesDiagram](uploads/3a2dea335bdf1e45dd60bfca9101ed44/RolesDiagram.jpg)
 
 
 
