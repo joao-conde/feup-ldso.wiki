@@ -1,1 +1,1 @@
-![image](uploads/d05e40ba5ff94005a4cc522923fca9c6/image.png)
+![High level component diagram](uploads/853e115856c522547c91e24df8e5c81d/canvas.png)
