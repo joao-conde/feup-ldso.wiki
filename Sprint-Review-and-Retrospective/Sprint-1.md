@@ -16,3 +16,7 @@ Closed issues:
 ****Velocity evaluation:**** The initial delay caused two of the sprint goal PBIs (
 [#1](https://gitlab.com/ldso18-19/t3g1/issues/1) and 
 [#8](https://gitlab.com/ldso18-19/t3g1/issues/8)) to not be completed, although they were being worked on. Since the initial delay, caused by a lack of knowledge about some of the tools used, is not to be expected again, the group considers the estimated velocity to not have been (grossly) off.
+
+# Burn down chart + End of project estimative
+![image](uploads/e67b354e4989bb0344ddb48b68c5683a/image.png)
+Considering the velocity in this sprint (~22 points) and that there are currently 75 points estimated left in the Backlog, the team would say that the project should be complete by the end of Sprint 5
