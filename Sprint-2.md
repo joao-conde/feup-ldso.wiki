@@ -18,7 +18,7 @@
 
 #### Stop
 - Stop taking too long to review merge requests;
-- Stop delaying closure of issues till the end of the sprint.
+- Stop delaying closure of issues until the end of the sprint.
 
 #### Continue
 - Good communication as a result from a sub-division of the group on smaller groups;
