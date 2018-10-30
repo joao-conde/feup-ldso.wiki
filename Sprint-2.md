@@ -12,8 +12,7 @@
 
 ## Action points
 #### Start
-- Start explaining how to test MRs more thoroughly;
-- Start (gradually) using more automated tools to ensure product quality;
+- Start explaining how to test MRs more thoroughly (if applicable);
 - Start managing PO expectations regarding future changes to the already planned project (new features should me minimised);
 - Start developing unit tests for all implemented features.
 
@@ -24,5 +23,5 @@
 #### Continue
 - Good communication as a result from a sub-division of the group on smaller groups;
 - Good communication of the development process and challenges with the PO;
-- Good division of tasks among team members.
-
+- Good division of tasks among team members;
+- Usage of more automated tools to ensure product quality (linter was a first step introduced later in the sprint).
