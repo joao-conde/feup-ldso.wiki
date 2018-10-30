@@ -1,6 +1,43 @@
-We follow [git-flow](https://datasift.github.io/gitflow/IntroducingGitFlow.html), with some additions to naming convention.
+## Coding Guidelines
+### JavaScript
+Indentation: 4 spaces;
+Strings: single-quote (e.g. 'this is a string');
 
-## Branch Naming
+We use the recommended ESLint profile, which includes the following rules:
+* enforce “for” loop update clause moving the counter in the right direction;
+* enforce return statements in getters;
+* disallow comparing against -0;
+* disallow assignment operators in conditional expressions;
+* disallow constant expressions in conditions;
+* disallow control characters in regular expressions;
+* disallow the use of debugger;
+* disallow duplicate arguments in function definitions;
+* disallow duplicate keys in object literals;
+* disallow duplicate case labels;
+* disallow empty block statements;
+* disallow empty character classes in regular expressions;
+* disallow reassigning exceptions in catch clauses;
+* disallow unnecessary boolean casts;
+* disallow unnecessary semicolons;
+* disallow reassigning function declarations;
+* disallow variable or function declarations in nested blocks;
+* disallow invalid regular expression strings in RegExp constructors;
+* disallow irregular whitespace outside of strings and comments;
+* disallow calling global object properties as functions;
+* disallow multiple spaces in regular expressions;
+* disallow sparse arrays;
+* disallow confusing multiline expressions;
+* disallow unreachable code after return, throw, continue, and break statements;
+* disallow control flow statements in finally blocks;
+* disallow negating the left operand of relational operators;
+* require calls to isNaN() when checking for NaN;
+* enforce comparing typeof expressions against valid strings.
+
+
+## Branching
+We follow [git-flow](https://datasift.github.io/gitflow/IntroducingGitFlow.html), with some additions to the naming convention.
+
+### Branch Naming
 All changes are forks from the ```develop``` branch or its forks, except hotfixes which may be fork the master branch directly (as dictated by git-flow).
 
 All branches are named as follows:
@@ -15,4 +52,3 @@ All branches are named as follows:
 * ```mobile``` for new development on the Mobile app;
 * ```web``` for new development on the Web app;
 * ```server``` for new development on the Server.
-
