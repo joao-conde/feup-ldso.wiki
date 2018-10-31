@@ -1,7 +1,8 @@
-## Coding Guidelines
+# Coding Guidelines
+* Indentation: 4 spaces;
+* Strings: single-quote (e.g. 'this is a string').
+
 ### JavaScript
-Indentation: 4 spaces;
-Strings: single-quote (e.g. 'this is a string');
 
 We use the recommended ESLint profile, which includes the following rules:
 * enforce “for” loop update clause moving the counter in the right direction;
@@ -34,7 +35,31 @@ We use the recommended ESLint profile, which includes the following rules:
 * enforce comparing typeof expressions against valid strings.
 
 
-## Branching
+### React
+React code must follow both the JavaScript rules and the React rules, which are as follows:
+* Prevent missing displayName in a React component definition (react/display-name);
+* Detect missing key prop (react/jsx-key);
+* Prevent comments from being inserted as text nodes (react/jsx-no-comment-textnodes);
+* Prevent duplicate properties in JSX (react/jsx-no-duplicate-props);
+* Prevent usage of unsafe target='_blank' (react/jsx-no-target-blank);
+* Disallow undeclared variables in JSX (react/jsx-no-undef);
+* Prevent passing of children as props (react/no-children-prop);
+* Prevent problem with children and props.dangerouslySetInnerHTML (react/no-danger-with-children);
+* Prevent usage of deprecated methods (react/no-deprecated);
+* Prevent direct mutation of this.state (react/no-direct-mutation-state);
+* Prevent usage of findDOMNode (react/no-find-dom-node);
+* Prevent usage of isMounted (react/no-is-mounted);
+* Prevent usage of the return value of React.render (react/no-render-return-value);
+* Prevent using string references (react/no-string-refs);
+* Prevent invalid characters from appearing in markup (react/no-unescaped-entities);
+* Prevent usage of unknown DOM property (react/no-unknown-property);
+* Prevent missing props validation in a React component definition (react/prop-types);
+* Prevent missing React when using JSX (react/react-in-jsx-scope);
+* Enforce ES5 or ES6 class for returning value in render function (react/require-render-return).
+
+
+
+# Branching Guidelines
 We follow [git-flow](https://datasift.github.io/gitflow/IntroducingGitFlow.html), with some additions to the naming convention.
 
 ### Branch Naming
