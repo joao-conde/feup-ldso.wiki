@@ -1,6 +1,10 @@
 # Coding Guidelines
-* Indentation: 4 spaces;
-* Strings: single-quote (e.g. 'this is a string').
+Coding guidelines are automatically enforced by linters:
+- [Babel w/ ESLint configuration](https://www.npmjs.com/package/babel-eslint) for the mobile app
+- [ESLint](https://www.npmjs.com/package/eslint-plugin-react) for the web app
+- [TSLint](https://www.npmjs.com/package/tslint) for the server 
+
+## (Some) Specific rules enforced
 
 ### JavaScript
 
