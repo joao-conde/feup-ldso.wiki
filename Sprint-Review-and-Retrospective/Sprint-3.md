@@ -13,7 +13,7 @@ Closed issues:
 [#64](https://gitlab.com/ldso18-19/t3g1/issues/64)
 [#65](https://gitlab.com/ldso18-19/t3g1/issues/65)
 
-****Velocity evaluation:**** The sprint backlog contained 23 points, out of which all of them were completed. However, the mobile app unit test structure proved to be a more difficult task than antecipated (4 points instead of 2), so in practice ~25 points was the actual sprint velocity.
+****Velocity evaluation:**** The sprint backlog contained 23 points, out of which all of them were completed. However, the mobile app unit test structure proved to be a more difficult task than antecipated (4 points instead of 2), so in practice ~25 points was the actual sprint velocity, which was a little higher than normal. This does not mean the next sprint backlog will have more effort points, as we consider ~20/21 our ideal velocity and, considering the next sprint will be during a busier period, do not want to get ahead of ourselves.
 
 # Retrospective
 ## What went well
