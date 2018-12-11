@@ -36,4 +36,4 @@ Closed issues:
 # Burn down chart + End of project estimative
 ![Sprint 5 burn down chart](uploads/dc79f99f8a11803a0b4c377c1a077016/image.png)
 (Note that, once again, despite the chart saying there was one issue left, all were successfully completed and closed)
-Considering the average sprint velocity (~21 points) and that there are still 29 points in the backlog, the project would be expected to be complete by an 8th sprint.
+Considering the average sprint velocity (~21 points) and that there are still 29 points in the backlog, the project would be expected to be complete by a 7th sprint.
